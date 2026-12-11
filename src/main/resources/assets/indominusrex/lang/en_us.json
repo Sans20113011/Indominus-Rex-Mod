@@ -1,0 +1,10 @@
+{
+  "entity.indominusrex.indominus_rex": "Indominus Rex",
+  "item.indominusrex.indominus_rex_spawn_egg": "Indominus Rex Spawn Egg",
+  "subtitles.indominusrex.roar": "Indominus Rex roars",
+  "subtitles.indominusrex.ambient": "Indominus Rex growls",
+  "subtitles.indominusrex.hurt": "Indominus Rex is hurt",
+  "subtitles.indominusrex.death": "Indominus Rex dies",
+  "subtitles.indominusrex.bite": "Indominus Rex bites",
+  "subtitles.indominusrex.step": "Indominus Rex stomps"
+}

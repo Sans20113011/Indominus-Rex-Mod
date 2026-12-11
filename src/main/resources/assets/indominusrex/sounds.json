@@ -1,0 +1,98 @@
+{
+  "entity.indominus_rex.roar": {
+    "subtitle": "subtitles.indominusrex.roar",
+    "sounds": [
+      {
+        "name": "indominusrex:entity/roar_1",
+        "attenuation_distance": 64
+      },
+      {
+        "name": "indominusrex:entity/roar_2",
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "entity.indominus_rex.ambient": {
+    "subtitle": "subtitles.indominusrex.ambient",
+    "sounds": [
+      {
+        "name": "indominusrex:entity/roar_2",
+        "attenuation_distance": 48,
+        "volume": 0.75
+      }
+    ]
+  },
+  "entity.indominus_rex.hurt": {
+    "subtitle": "subtitles.indominusrex.hurt",
+    "sounds": [
+      {
+        "name": "indominusrex:entity/hurt_1",
+        "attenuation_distance": 40
+      },
+      {
+        "name": "indominusrex:entity/hurt_2",
+        "attenuation_distance": 40
+      }
+    ]
+  },
+  "entity.indominus_rex.death": {
+    "subtitle": "subtitles.indominusrex.death",
+    "sounds": [
+      {
+        "name": "indominusrex:entity/death",
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "entity.indominus_rex.bite": {
+    "subtitle": "subtitles.indominusrex.bite",
+    "sounds": [
+      {
+        "name": "indominusrex:entity/bite",
+        "attenuation_distance": 40
+      }
+    ]
+  },
+  "entity.indominus_rex.step": {
+    "subtitle": "subtitles.indominusrex.step",
+    "sounds": [
+      {
+        "name": "indominusrex:entity/step_1",
+        "attenuation_distance": 36
+      },
+      {
+        "name": "indominusrex:entity/step_2",
+        "attenuation_distance": 36
+      },
+      {
+        "name": "indominusrex:entity/step_3",
+        "attenuation_distance": 36
+      },
+      {
+        "name": "indominusrex:entity/step_4",
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "entity.indominus_rex.run_step": {
+    "subtitle": "subtitles.indominusrex.step",
+    "sounds": [
+      {
+        "name": "indominusrex:entity/run_1",
+        "attenuation_distance": 36
+      },
+      {
+        "name": "indominusrex:entity/run_2",
+        "attenuation_distance": 36
+      },
+      {
+        "name": "indominusrex:entity/run_3",
+        "attenuation_distance": 36
+      },
+      {
+        "name": "indominusrex:entity/run_4",
+        "attenuation_distance": 36
+      }
+    ]
+  }
+}

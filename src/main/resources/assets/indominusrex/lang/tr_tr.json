@@ -1,0 +1,10 @@
+{
+  "entity.indominusrex.indominus_rex": "Indominus Rex",
+  "item.indominusrex.indominus_rex_spawn_egg": "Indominus Rex Canlandırma Yumurtası",
+  "subtitles.indominusrex.roar": "Indominus Rex kükrüyor",
+  "subtitles.indominusrex.ambient": "Indominus Rex hırlıyor",
+  "subtitles.indominusrex.hurt": "Indominus Rex yaralandı",
+  "subtitles.indominusrex.death": "Indominus Rex öldü",
+  "subtitles.indominusrex.bite": "Indominus Rex ısırıyor",
+  "subtitles.indominusrex.step": "Indominus Rex yürüyor"
+}
